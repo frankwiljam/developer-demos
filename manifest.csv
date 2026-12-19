@@ -1,0 +1,9 @@
+﻿Source,Bytes,Status,Archive path
+brief.txt,12,Unique,Documents/brief.txt
+client/summary.txt,12,Unique,Documents/summary.txt
+copies/notes.txt,12,Duplicate,Documents/brief.txt
+copies/preferences.json,17,Unique,Data/preferences.json
+June/orders.csv,15,Unique,Data/orders.csv
+May/orders.csv,15,Unique,Data/orders-2.csv
+old/labels.xml,9,Unique,Other/labels.xml
+settings.json,17,Duplicate,Data/preferences.json
