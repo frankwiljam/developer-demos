@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>File Harbor / Archive report</title>
+    <style>$styles</style>
+  </head>
+  <body>
+    <small>FILE HARBOR / ARCHIVE REPORT</small>
+    <h1>$unique unique files</h1>
+    $total files scanned · $duplicates duplicates skipped · Originals preserved
+    <div>
+      <table>
+        <thead><tr>$headings</tr></thead>
+        <tbody>
+          $rows
+        </tbody>
+      </table>
+    </div>
+    <a href="manifest.csv" download>Download CSV manifest ↓</a>
+  </body>
+</html>

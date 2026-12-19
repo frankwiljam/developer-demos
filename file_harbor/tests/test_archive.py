@@ -1,7 +1,9 @@
 import unittest
 from tempfile import TemporaryDirectory
 from pathlib import Path
-from organize import organize, demo
+
+from file_harbor import organize
+from file_harbor.sample import demo
 
 
 class TestArchive(unittest.TestCase):

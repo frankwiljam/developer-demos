@@ -1,1 +1,25 @@
-{"private":true,"scripts":{"build":"esbuild app.jsx --bundle --minify --outfile=app.js"},"dependencies":{"react":"19.2.5","react-dom":"19.2.5"},"devDependencies":{"esbuild":"0.25.12"}}
+{
+  "name": "developer-demos",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tide && esbuild tide/src/main.tsx --bundle --minify --outfile=assets/tide.js",
+    "test": "node --test tide/tests/*.test.mjs",
+    "format": "prettier --write tide index.html tide.html assets/site.css package.json",
+    "check": "prettier --check tide index.html tide.html assets/site.css package.json && npm test && npm run build"
+  },
+  "dependencies": {
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "~5.9.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "prettier": "3.10.1"
+  }
+}
